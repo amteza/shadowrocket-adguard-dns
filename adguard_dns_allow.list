@@ -1,4 +1,4 @@
-# AdGuard DNS filter v1.0.89.31 for Shadowrocket — converted 2026-12-08 18:18 UTC
+# AdGuard DNS filter v1.0.89.39 for Shadowrocket — converted 2026-12-09 11:15 UTC
 # Source: https://filters.adtidy.org/dns/filter_1.txt
 DOMAIN,ads.adsterra.com
 DOMAIN,adsterra.com
@@ -188,6 +188,7 @@ DOMAIN-SUFFIX,tlaol.com
 DOMAIN-SUFFIX,tlh.gedidigital.it
 DOMAIN-SUFFIX,tms.capitalone.com
 DOMAIN-SUFFIX,torimochi.line-apps.com
+DOMAIN-SUFFIX,tourism.visitorlando.com
 DOMAIN-SUFFIX,tr.rdrtr.com
 DOMAIN-SUFFIX,track.rutarget.ru
 DOMAIN-SUFFIX,track.webgains.com
