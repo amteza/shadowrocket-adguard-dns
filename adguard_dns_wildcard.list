@@ -1,4 +1,4 @@
-# AdGuard DNS filter v1.0.89.64 for Shadowrocket — converted 2026-12-11 15:00 UTC
+# AdGuard DNS filter v1.0.89.74 for Shadowrocket — converted 2026-12-12 09:30 UTC
 # Source: https://filters.adtidy.org/dns/filter_1.txt
 DOMAIN-WILDCARD,*-datareceiver.aki-game.net
 DOMAIN-WILDCARD,*-default-cn.rum.aliyuncs.com
@@ -347,6 +347,7 @@ DOMAIN-WILDCARD,*.util-*.simply-hentai.com
 DOMAIN-WILDCARD,*.v*-ad.video.yximgs.com
 DOMAIN-WILDCARD,*.v*.sitecounter.site
 DOMAIN-WILDCARD,*.valentine.xhamster.*
+DOMAIN-WILDCARD,*.vitals-prod-*.run.app
 DOMAIN-WILDCARD,*.w*statistics.info
 DOMAIN-WILDCARD,*.weblogger-wss.cool*cloud.com
 DOMAIN-WILDCARD,*.wslog-global-dual.cool*cloud.com
@@ -706,6 +707,7 @@ DOMAIN-WILDCARD,util-*.simply-hentai.com
 DOMAIN-WILDCARD,v*-ad.video.yximgs.com
 DOMAIN-WILDCARD,v*.sitecounter.site
 DOMAIN-WILDCARD,valentine.xhamster.*
+DOMAIN-WILDCARD,vitals-prod-*.run.app
 DOMAIN-WILDCARD,w*statistics.info
 DOMAIN-WILDCARD,weblogger-wss.cool*cloud.com
 DOMAIN-WILDCARD,wslog-global-dual.cool*cloud.com
