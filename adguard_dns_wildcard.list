@@ -1,4 +1,4 @@
-# AdGuard DNS filter v1.0.91.32 for Shadowrocket — converted 2026-12-26 05:49 UTC
+# AdGuard DNS filter v1.0.91.36 for Shadowrocket — converted 2026-12-26 12:57 UTC
 # Source: https://filters.adtidy.org/dns/filter_1.txt
 DOMAIN-WILDCARD,*-datareceiver.aki-game.net
 DOMAIN-WILDCARD,*-default-cn.rum.aliyuncs.com
