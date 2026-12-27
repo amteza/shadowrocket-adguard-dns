@@ -1,4 +1,4 @@
-# AdGuard DNS filter v1.0.91.47 for Shadowrocket — converted 2026-12-27 13:11 UTC
+# AdGuard DNS filter v1.0.91.52 for Shadowrocket — converted 2026-12-27 22:13 UTC
 # Source: https://filters.adtidy.org/dns/filter_1.txt
 DOMAIN,ads.adsterra.com
 DOMAIN,adsterra.com
