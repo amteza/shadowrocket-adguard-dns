@@ -1,4 +1,4 @@
-# AdGuard DNS filter v1.0.91.55 for Shadowrocket — converted 2026-12-28 06:22 UTC
+# AdGuard DNS filter v1.0.91.63 for Shadowrocket — converted 2026-12-28 22:24 UTC
 # Source: https://filters.adtidy.org/dns/filter_1.txt
 DOMAIN-WILDCARD,*-datareceiver.aki-game.net
 DOMAIN-WILDCARD,*-default-cn.rum.aliyuncs.com
@@ -29,7 +29,6 @@ DOMAIN-WILDCARD,*.adcs-*.myappsget.com
 DOMAIN-WILDCARD,*.adi*.cnool.net
 DOMAIN-WILDCARD,*.adimg*.search.naver.net
 DOMAIN-WILDCARD,*.admicro*.vcmedia.vn
-DOMAIN-WILDCARD,*.admob-app-id-*.firebaseio.com
 DOMAIN-WILDCARD,*.ads*-normal*.zijieapi.com
 DOMAIN-WILDCARD,*.ads*-normal-*.zijieapi.com
 DOMAIN-WILDCARD,*.ads*-normal-lq.zijieapi.com
@@ -390,7 +389,6 @@ DOMAIN-WILDCARD,adcs-*.myappsget.com
 DOMAIN-WILDCARD,adi*.cnool.net
 DOMAIN-WILDCARD,adimg*.search.naver.net
 DOMAIN-WILDCARD,admicro*.vcmedia.vn
-DOMAIN-WILDCARD,admob-app-id-*.firebaseio.com
 DOMAIN-WILDCARD,ads*-normal*.zijieapi.com
 DOMAIN-WILDCARD,ads*-normal-*.zijieapi.com
 DOMAIN-WILDCARD,ads*-normal-lq.zijieapi.com
