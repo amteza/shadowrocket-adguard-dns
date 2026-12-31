@@ -1,6 +1,8 @@
 # AdGuard DNS filter for Shadowrocket
 
-The [AdGuard DNS filter](https://github.com/AdguardTeam/AdguardSDNSFilter) and [HaGeZi's RegEx/Wildcard rules](https://github.com/hagezi/dns-blocklists) converted into Shadowrocket rule files and refreshed every 6 hours by GitHub Actions.
+GitHub Actions converts the [AdGuard DNS filter](https://github.com/AdguardTeam/AdguardSDNSFilter) and HaGeZi's RegEx/Wildcard rules into Shadowrocket rule files every 6 hours.
+
+The HaGeZi converter tries [DNSBunker](https://hagezi-mirror.dnsbunker.org/adguard/regex-wildcard-rules.txt) first and falls back to [GitLab](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adguard/regex-wildcard-rules.txt) if the download fails or the list fails validation. The generated file header records which source supplied the rules.
 
 | File | Shadowrocket rule |
 |---|---|
