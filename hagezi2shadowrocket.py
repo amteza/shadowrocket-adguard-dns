@@ -13,11 +13,13 @@ Shadowrocket has no domain-regex rule, so:
 import ipaddress
 import re
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
 SOURCE = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adguard/regex-wildcard-rules.txt"
+MIRROR = "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adguard/regex-wildcard-rules.txt"
 
 KEYWORD = re.compile(r"^\|\*([a-z0-9.-]+)\*\^$")
 IP_PREFIX = re.compile(r"^/\^(\d{1,3})\\\.(\d{1,3})\\\.(\d{1,3})\\\.")
@@ -67,8 +69,20 @@ def tracker_rules(rule):
 def main():
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(".")
     out.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(SOURCE, headers={"User-Agent": "hagezi2shadowrocket"})
-    text = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+    def download(url):
+        req = urllib.request.Request(url, headers={"User-Agent": "hagezi2shadowrocket"})
+        with urllib.request.urlopen(req, timeout=60) as response:
+            return response.read().decode("utf-8")
+
+    try:
+        text = download(SOURCE)
+    except urllib.error.HTTPError as exc:
+        if exc.code != 404:
+            raise
+        print("::warning::HaGeZi returned 404 on GitHub. Using the jsDelivr mirror, which may be cached.")
+        text = download(MIRROR)
+        if not text.startswith("! Title: HaGeZi's RegEx/Wildcard rules"):
+            raise ValueError("Unexpected HaGeZi mirror response")
 
     rules, skipped, version = [], [], "?"
     for raw in text.splitlines():
@@ -86,6 +100,8 @@ def main():
         else:
             skipped.append(line)
 
+    if not rules:
+        raise ValueError("No HaGeZi rules converted")
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     tag = f" v{version}" if version != "?" else ""
     header = (f"# HaGeZi RegEx/Wildcard{tag} for Shadowrocket — converted {stamp}\n"
